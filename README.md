@@ -1,21 +1,25 @@
-# Hi, I'm Sye 👋
+## Sye
 
-BSIT student from the Philippines. I build **websites and web apps for small businesses**: fast, mobile-friendly, and easy to update.
+BSIT student from the Philippines. I build fast, mobile-friendly websites and small web apps for small businesses, and I make them easy for the owner to update.
 
-- 🌐 **Portfolio:** [sye-portfolio.vercel.app](https://sye-portfolio.vercel.app)
-- 💼 **Open for:** business websites, landing pages, simple web apps
-- 📫 **Contact:** use the form on my portfolio
+**Portfolio:** [sye-portfolio.vercel.app](https://sye-portfolio.vercel.app)<br>
+**Open for:** business websites, product catalogs, simple order and booking apps<br>
+**Contact:** the form on my portfolio
 
-### 🛠️ What I use
-HTML · CSS · JavaScript · Supabase · Vercel · Python · Git/GitHub
+### Projects
 
-### 📌 Projects
-| Project | What it is |
-| :--- | :--- |
-| [portfolio](https://github.com/sye-dev/portfolio) | My portfolio site (HTML, CSS, JS + GSAP motion) |
-| [lockin-tracker](https://github.com/sye-dev/lockin-tracker) | Study focus timer that saves sessions to the cloud (Supabase) |
-| [uac-token-tracker](https://github.com/sye-dev/uac-token-tracker) | Tracks AI token usage and cost across local and cloud models (Python) |
-| [ascii-periodic-mutation118](https://github.com/sye-dev/ascii-periodic-mutation118) | A 10-stage survival RPG based on the periodic table |
+| Project | What it is | Built with |
+| :--- | :--- | :--- |
+| [Cabiao Local Help](https://cabiao-local-help.vercel.app) | A free job board for the town of Cabiao, Nueva Ecija | Web app on Vercel |
+| [lockin-tracker](https://github.com/sye-dev/lockin-tracker) | A study timer that saves focus sessions to the cloud | JavaScript, Supabase |
+| [uac-token-tracker](https://github.com/sye-dev/uac-token-tracker) | Tracks token usage and cost across local and cloud AI models | Python, SQLite |
+| [ascii-periodic-mutation118](https://github.com/sye-dev/ascii-periodic-mutation118) | A 10-stage survival RPG built on the periodic table | Python |
+| [portfolio](https://github.com/sye-dev/portfolio) | The site linked above | HTML, CSS, JavaScript |
 
-### 🌱 Right now
-Learning by building real projects, using AI to work faster, and reading every line it writes.
+### Tools
+
+HTML, CSS, JavaScript, Supabase, Vercel, Python, Git and GitHub
+
+### Right now
+
+Learning by building real projects. I use AI to work faster, and I read and test every line before it ships.
