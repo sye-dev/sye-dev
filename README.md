@@ -1,25 +1,24 @@
-## Sye
+## Hi, I'm John Patrick (Sye)
 
-BSIT student from the Philippines. I build fast, mobile-friendly websites and small web apps for small businesses, and I make them easy for the owner to update.
+I build websites for small businesses in the Philippines: resorts, shops and local services. Pages load fast on mobile data, work on any phone, and the owner can update them without calling me.
 
-**Portfolio:** [sye-portfolio.vercel.app](https://sye-portfolio.vercel.app)<br>
-**Open for:** business websites, product catalogs, simple order and booking apps<br>
-**Contact:** the form on my portfolio
+I'm a 2nd-year BSIT student in Nueva Ecija, and I take on small paid projects.
 
-### Projects
+### Work you can open
 
-| Project | What it is | Built with |
-| :--- | :--- | :--- |
-| [Cabiao Local Help](https://cabiao-local-help.vercel.app) | A free job board for the town of Cabiao, Nueva Ecija | Web app on Vercel |
-| [lockin-tracker](https://github.com/sye-dev/lockin-tracker) | A study timer that saves focus sessions to the cloud | JavaScript, Supabase |
-| [uac-token-tracker](https://github.com/sye-dev/uac-token-tracker) | Tracks token usage and cost across local and cloud AI models | Python, SQLite |
-| [ascii-periodic-mutation118](https://github.com/sye-dev/ascii-periodic-mutation118) | A 10-stage survival RPG built on the periodic table | Python |
-| [portfolio](https://github.com/sye-dev/portfolio) | The site linked above | HTML, CSS, JavaScript |
+- **[Courtside Kicks](https://courtside-kicks.vercel.app)** · a live sneaker catalog for a store in Cabiao. Customers pick a shoe and size, then order on Messenger with the message already written. The owner adds shoes and photos from an admin page. [Code](https://github.com/sye-dev/courtside-kicks)
+- **[Private resort sample](https://sye-dev.github.io/resort-sample-site/)** · a one-page site for Laguna private resorts, with an open-dates calendar that writes the Viber or text inquiry for the guest. [Code](https://github.com/sye-dev/resort-sample-site)
+- **[Cabiao Local Help](https://cabiao-local-help.vercel.app)** · a free board where people in Cabiao post small jobs and others take them.
 
-### Tools
+### Other things I've built
 
-HTML, CSS, JavaScript, Supabase, Vercel, Python, Git and GitHub
+- [lockin-tracker](https://github.com/sye-dev/lockin-tracker) · a study timer that saves each focus session to a database
+- [uac-token-tracker](https://github.com/sye-dev/uac-token-tracker) · a local proxy and dashboard that counts AI model token usage and cost
 
-### Right now
+### What I use
 
-Learning by building real projects. I use AI to work faster, and I read and test every line before it ships.
+HTML, CSS, JavaScript, Supabase, Vercel, GitHub Pages, Python, Git
+
+### Work with me
+
+I can build a one-page business site, a product catalog with Messenger ordering, or a simple booking or inquiry page. I'll show you a free preview with your own photos before you pay.
